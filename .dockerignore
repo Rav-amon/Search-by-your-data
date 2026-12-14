@@ -1,0 +1,17 @@
+node_modules
+client/node_modules
+client/dist
+server/dist
+.venv
+venv
+.git
+.gitignore
+.cursor
+*.log
+.DS_Store
+data/*.db
+data/*.db-*
+.env
+demo
+agent-transcripts
+**/.vite

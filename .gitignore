@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/*.db
+data/*.db-*
+client/dist/
+.DS_Store
+.env
+*.log
+.vite/
+.venv/
+venv/
+__pycache__/
